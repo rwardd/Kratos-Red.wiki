@@ -7,6 +7,6 @@ The goal of this project is to utilise the [AMG8833](https://www.sparkfun.com/pr
 insert team overview and team photos
 
 
-#Kratos-Red-2 Project Overview
+# Kratos-Red-2 Project Overview
 insert project overview
 
