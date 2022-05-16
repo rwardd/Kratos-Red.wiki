@@ -10,3 +10,27 @@ insert team overview and team photos
 # Kratos-Red-2 Project Overview
 insert project overview
 
+## Kratos-Red-2.1 Project Scenario Description
+insert description
+
+## Kratos-Red-2.2 Key Performance Indicators
+insert KPIS
+
+## Kratos-Red-2.3 System Overview
+insert system overview
+
+## Kratos-Red-2.4 Sensor Integration
+insert sensor integration
+
+## Kratos-Red-2.5 Wireless Network Communication
+insert wireless network communication
+
+## Kratos-Red-2.6 Algorithm Schemes Used
+insert algo schemes
+
+# Kratos-Red-3 Equipment
+insert equipment
+
+
+
+
