@@ -1,0 +1,1 @@
+- [Kratos-Red-1 - Welcome](https://github.com/rwardd/Kratos-Red/wiki#kratos-red-wiki)
