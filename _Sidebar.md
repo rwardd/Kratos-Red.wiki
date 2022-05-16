@@ -1,3 +1,0 @@
-- [Kratos-Red-1 - Welcome](https://github.com/rwardd/Kratos-Red/wiki#kratos-red-wiki)
-- [Kratos-Red-2 - Team Overview](https://github.com/rwardd/Kratos-Red/wiki#kratos-red-1-team-overview)
-- [Kratos-Red-3 - Project Overview](https://github.com/rwardd/Kratos-Red/wiki#kratos-red-2-project-overview)
