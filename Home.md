@@ -36,7 +36,8 @@ The project Overview including Scenario Description, KPIs, System Overview, Sens
 Currently a WIP and will be updated and maintained throughout the project.
 
 ## Kratos-Red-2.1 Project Scenario Description
-The CSSE4010 Kratos-Red project aims to detect a person's respiratory rate, heart rate and blood oxygen concentration using minimal intrusion, i.e. very little sensor contact.  This will be accomplished by using the AMG8833 GRID-EYE sensor array and the MAX30102 Heart Rate and Oximeter Pulse sensor.  
+The CSSE4010 Kratos-Red project aims to detect a person's respiratory rate, heart rate and blood oxygen concentration using minimal intrusion, i.e. very little sensor contact.  This will be accomplished by using the AMG8833 GRID-EYE sensor array and the MAX30102 Heart Rate and Oximeter Pulse sensor. The respiratory rate will be attempted to be tracked while a person is moving, and the heart rate and blood oxygen will be attempted to be measured from all fingers on the persons hand (instead of just the one pointer finger). The project will use two microcontrollers to handle the data communication, utilising the Zephyr RTOS and the BLE architecture. BLE GATT will be used, with the Particle Argon acting as the server and the nrf dongle acting as the client.
+
 ## Kratos-Red-2.2 Key Performance Indicators
 insert KPIS
 
