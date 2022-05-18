@@ -11,6 +11,8 @@ Will be in charge of:
 * Web Dashboard
 * Python Data Processing
 
+Ryan will be first completing the i2c integration between the Particle Argon and the MAX30102, which will allow the heart beat to be derived when a finger is placed on the sensor.  Next, the nrf dongle wireless communication will be implemented, which will allow remote-to-PC communication, using GATT profiling from the Particle Argon. This data can be processed and uploaded to a [web dashboard](tago.io).  Ryan's main role in the previous practicals was working on the nrf58240 to receive remote data and process it using Python, therefore, he will be working on the processing and receiving of data from the Particle Argon.
+
 ## Tom
 Will be in charge of 
 * AMG8833 GRID-EYE Sensor
