@@ -44,7 +44,7 @@ A list of KPIs are shown below:
 2. Can measure heart rate of person 
 
 ## Kratos-Red-2.3 System Overview
-![Block Diagram](https://github.com/rwardd/Kratos-Red/blob/main/blockdiagram.jpg)
+
 
 The system consists of two sensors: AMG8833 (Top Left) & MAX30102 (Bottom Left). The sensors transfer data to the Particle Argon via I2C 
 
