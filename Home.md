@@ -29,7 +29,16 @@ insert wireless network communication
 insert algo schemes
 
 # Kratos-Red-3 Equipment
-insert equipment
+Equipment Used in Project:
+1. Particle Argon
+2. MAX30102 Heart Rate Sensor
+3. Panasonic GRID-EYE Sensor
+4. nrf58240 Dongle
+5. Wires
+6. J-Link Edu Programmer 
+7. Zephyr RTOS
+
+
 
 
 
