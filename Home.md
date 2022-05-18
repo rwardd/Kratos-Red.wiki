@@ -26,11 +26,17 @@ The team consists of Ryan Ward (Left) and Tom Salpietro (Right)
 
 
 # Kratos-Red-2 Project Overview
-insert project overview
+
+Short Title: Kratos-Red
+
+Long Title: Heart Rate, Blood Oxygen and Respiratory Rate detection using AMG8833 GRID-EYE and MAX30102
+
+The project Overview including Scenario Description, KPIs, System Overview, Sensor Integration, Wireless Network Communication and Algorithm Schemes used are shown below.
+
+Currently a WIP and will be updated and maintained throughout the project.
 
 ## Kratos-Red-2.1 Project Scenario Description
-insert description
-
+The CSSE4010 Kratos-Red project aims to detect a person's respiratory rate, heart rate and blood oxygen concentration using minimal intrusion, i.e. very little sensor contact.  This will be accomplished by using the AMG8833 GRID-EYE sensor array and the MAX30102 Heart Rate and Oximeter Pulse sensor.  
 ## Kratos-Red-2.2 Key Performance Indicators
 insert KPIS
 
