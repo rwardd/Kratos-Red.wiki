@@ -5,7 +5,7 @@ The goal of this project is to utilise the [AMG8833](https://www.sparkfun.com/pr
 
 # Kratos-Red-1 Team Overview
 insert team overview and team photos
-
+![Team Photo](https://github.com/rwardd/Kratos-Red/blob/main/Photo%20on%2018-5-2022%20at%201.36%20pm.jpg)
 
 
 # Kratos-Red-2 Project Overview
