@@ -32,7 +32,7 @@ insert algo schemes
 Equipment Used in Project:
 1. Particle Argon
 2. [MAX30102](https://www.aliexpress.com/item/4000084867130.html?spm=a2g0o.order_list.0.0.23eb1802KcGsAK) Heart Rate Sensor
-3. [Panasonic GRID-EYE Sensor](https://www.sparkfun.com/products/14607?_ga=2.96708764.288585131.1652335703-1549753644.1547615195)
+3. [Panasonic AMG8833 GRID-EYE Sensor](https://www.sparkfun.com/products/14607?_ga=2.96708764.288585131.1652335703-1549753644.1547615195)
 4. nrf58240 Dongle
 5. Wires
 6. J-Link Edu Programmer 
