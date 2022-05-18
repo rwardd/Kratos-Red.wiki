@@ -4,7 +4,22 @@ The goal of this project is to utilise the [AMG8833](https://www.sparkfun.com/pr
 
 
 # Kratos-Red-1 Team Overview
-insert team overview and team photos
+## Ryan
+Will be in charge of:
+* MAX30102 Heart Rate Sensor
+* nrf52840 Dongle Wireless Communication
+* Web Dashboard
+* Python Data Processing
+
+## Tom
+Will be in charge of 
+* AMG8833 GRID-EYE Sensor
+* Particle Argon Wireless Communication
+* Python Data Processing
+* AI/ML Processing
+
+## Team Photo
+The team consists of Ryan Ward (Left) and Tom Salpietro (Right)
 ![Team Photo](https://github.com/rwardd/Kratos-Red/blob/main/Photo%20on%2018-5-2022%20at%201.36%20pm.jpg)
 
 
@@ -34,7 +49,7 @@ Equipment Used in Project:
 1. Particle Argon
 2. [MAX30102](https://www.aliexpress.com/item/4000084867130.html?spm=a2g0o.order_list.0.0.23eb1802KcGsAK) Heart Rate Sensor
 3. [Panasonic AMG8833 GRID-EYE Sensor](https://www.sparkfun.com/products/14607?_ga=2.96708764.288585131.1652335703-1549753644.1547615195)
-4. nrf58240 Dongle
+4. nrf52840 Dongle
 5. Wires
 6. J-Link Edu Programmer 
 7. Zephyr RTOS
