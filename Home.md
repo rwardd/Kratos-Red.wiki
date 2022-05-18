@@ -44,7 +44,7 @@ A list of KPIs are shown below:
 2. Can measure heart rate of person 
 
 ## Kratos-Red-2.3 System Overview
-insert system overview
+![Block Diagram](https://github.com/rwardd/Kratos-Red/blob/main/blockdiagram.jpg)
 
 ## Kratos-Red-2.4 Sensor Integration
 insert sensor integration
