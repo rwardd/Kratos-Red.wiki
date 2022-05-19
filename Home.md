@@ -72,7 +72,16 @@ The wireless message protocol diagram is shown below:
 ![Block Diagram](https://github.com/rwardd/Kratos-Red/blob/main/wirelessprotocol.jpg)
 
 ## Kratos-Red-2.6 Algorithm Schemes Used
-insert algo schemes
+There will be multiple algorithms to measure both the heart rate and blood oxygen of the user. These include signal filtering algorithms, as well as an SPO2 algorithm to measure blood oxygen level.
+
+The SPO2 Algorithm comes in the form: 
+
+```SPO2 = aR^2 + bR + c```
+
+Where a, b and c are constants provided by the datasheet, and R is calculated by:
+
+```R = ((AC_red)/(DC_red))/((AC_ir)/(DC_ir))```
+
 
 # Kratos-Red-3 Equipment
 Equipment Used in Project:
