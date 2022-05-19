@@ -55,7 +55,8 @@ A list of KPIs are shown below:
 ## Kratos-Red-2.3 System Overview
 ![Block Diagram](https://github.com/rwardd/Kratos-Red/blob/main/blockdiagram1.jpg)
 
-The system consists of two sensors: AMG8833 (Top Left) & MAX30102 (Bottom Left). The sensors transfer data to the Particle Argon via I2C. The data is stored in GATT buffers, which the NRF52840 Dongle reads from. The neccesary data is sent via serial to the PC which processes the data and uploads it to a dashboard.
+The system consists of two sensors: AMG8833 (Top Left) & MAX30102 (Bottom Left). The sensors transfer data to the Particle Argon via I2C. The data is stored in GATT buffers, which the NRF52840 Dongle reads from. The neccesary data is sent via serial to the PC which processes the data and uploads it to a dashboard. The image below is the general software flow for the embedded devices:
+![Block Diagram](https://github.com/rwardd/Kratos-Red/blob/main/softwareflow.jpg)
 
 ## Kratos-Red-2.4 Sensor Integration
 The system utilises two sensors: AMG8833 & MAX30102. 
