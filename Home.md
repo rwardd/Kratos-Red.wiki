@@ -56,10 +56,14 @@ A list of KPIs are shown below:
 The system consists of two sensors: AMG8833 (Top Left) & MAX30102 (Bottom Left). The sensors transfer data to the Particle Argon via I2C. The data is stored in GATT buffers, which the NRF52840 Dongle reads from. The neccesary data is sent via serial to the PC which processes the data and uploads it to a dashboard.
 
 ## Kratos-Red-2.4 Sensor Integration
-insert sensor integration
+The system utilises two sensors: AMG8833 & MAX30102. 
+The AMG8833 is a high precisioninfrared array sensor. It interfaces via I2C and the data consists of an 8x8 array that contains the temperature at each pixel.
+The MAX30102 is a High-Sensitivity Pulse Oximeter and Heart-Rate Sensor. It also interfaces via I2C and produces a variety of data such as: heart rate, oxygen saturation and temperature.
+The sensors are integrated to form a biometric sensor hub. Since both sensors are interfaced via I2C, the SDA and SCL lines of each sensor is connected to the Particle Argon's SDA and SCL lines. The I2C addresses of the AMG8833 and MAX30102 are 0x69 and 0x57, respectively. This allows a "multi slave" interface on the device. 
+The data transferred from the sensors can then be processed on a "base station" where the required biometric values are calculated.
 
 ## Kratos-Red-2.5 Wireless Network Communication
-insert wireless network communication
+To create a hand-held device, the Particle Argon will communicate with the NRF52840 Dongle via Bluetooth Low Energy (BLE). The 8x8 grid will be stored using GATT characteristics on the Argon and the Dongle will read from the local GATT profile on the Argon. Reading from a GATT profile will maintain a high refresh rate (minimum 4 Hz) to allow for calculation of heart rate, respiratory rate and other vital biometric measurements.
 
 ## Kratos-Red-2.6 Algorithm Schemes Used
 insert algo schemes
