@@ -20,6 +20,8 @@ Will be in charge of
 * Python Data Processing
 * AI/ML Processing
 
+Tom will be first integrating the I2C interface between the Particle Argon and the AMG8833. This will allow for temperature detection and, ultimately, respiratory/heart rate when pointed at a person's upper body. Furthermore, the wireless interface (BLE) will be implemented which will allow remote-to-PC communication, using GATT profiles. This data will be processed in the base station. Tom's roles in the previous pracs consisted of: configuring the 'peripheral' role of GATT communication, sending data to a base station and processing data on the base station.
+
 ## Team Photo
 The team consists of Ryan Ward (Left) and Tom Salpietro (Right)
 ![Team Photo](https://github.com/rwardd/Kratos-Red/blob/main/Photo%20on%2018-5-2022%20at%201.36%20pm.jpg)
@@ -57,10 +59,9 @@ The system consists of two sensors: AMG8833 (Top Left) & MAX30102 (Bottom Left).
 
 ## Kratos-Red-2.4 Sensor Integration
 The system utilises two sensors: AMG8833 & MAX30102. 
-The AMG8833 is a high precisioninfrared array sensor. It interfaces via I2C and the data consists of an 8x8 array that contains the temperature at each pixel.
-The MAX30102 is a High-Sensitivity Pulse Oximeter and Heart-Rate Sensor. It also interfaces via I2C and produces a variety of data such as: heart rate, oxygen saturation and temperature.
+The AMG8833 is a high precisioninfrared array sensor. It interfaces via I2C and the data consists of 64, 16-bit integers which represent the temerature at each pixel in the 8x8 array. 
+The MAX30102 is a High-Sensitivity Pulse Oximeter and Heart-Rate Sensor. It also interfaces via I2C and produces a variety of data such as: heart rate, oxygen saturation and temperature. The Argon reads 1 internal FIFO register on the MAX30102 which contains an 8 bit integer representing the data collected from the on board IR LED.
 The sensors are integrated to form a biometric sensor hub. Since both sensors are interfaced via I2C, the SDA and SCL lines of each sensor is connected to the Particle Argon's SDA and SCL lines. The I2C addresses of the AMG8833 and MAX30102 are 0x69 and 0x57, respectively. This allows a "multi slave" interface on the device. 
-The data transferred from the sensors can then be processed on a "base station" where the required biometric values are calculated.
 
 ## Kratos-Red-2.5 Wireless Network Communication
 To create a hand-held device, the Particle Argon will communicate with the NRF52840 Dongle via Bluetooth Low Energy (BLE). The 8x8 grid will be stored using GATT characteristics on the Argon and the Dongle will read from the local GATT profile on the Argon. Reading from a GATT profile will maintain a high refresh rate (minimum 4 Hz) to allow for calculation of heart rate, respiratory rate and other vital biometric measurements.
