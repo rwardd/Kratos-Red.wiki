@@ -65,6 +65,8 @@ The sensors are integrated to form a biometric sensor hub. Since both sensors ar
 
 ## Kratos-Red-2.5 Wireless Network Communication
 To create a hand-held device, the Particle Argon will communicate with the NRF52840 Dongle via Bluetooth Low Energy (BLE). The 8x8 grid will be stored using GATT characteristics on the Argon and the Dongle will read from the local GATT profile on the Argon. Reading from a GATT profile will maintain a high refresh rate (minimum 4 Hz) to allow for calculation of heart rate, respiratory rate and other vital biometric measurements.
+The wireless message protocol diagram is shown below:
+![Block Diagram](https://github.com/rwardd/Kratos-Red/blob/main/wirelessprotocol.jpg)
 
 ## Kratos-Red-2.6 Algorithm Schemes Used
 insert algo schemes
