@@ -43,15 +43,34 @@ The CSSE4010 Kratos-Red project aims to detect a person's respiratory rate, hear
 
 ## Kratos-Red-2.2 Key Performance Indicators
 A list of KPIs are shown below:
-1. Can measure respiratory rate of person at 1m away
-2. Can measure heart rate of person with 90% accuracy
-3. Can measure blood oxygen levels of person with 90% accuracy
-4. Wireless Communication of sensor data between Remote and PC using BLE GATT
-5. Use Signal Processing, Sensing and Time Synchronisation techniques to process data
+### KPI 1
+
+Can measure respiratory rate of person at 1m away
+### KPI 2
+
+Can measure heart rate of person with 90% accuracy
+### KPI 3
+
+Can measure blood oxygen levels of person with 90% accuracy
+### KPI 4
+
+Wireless Communication of sensor data between Remote and PC using BLE GATT
+
+### KPI 5
+Use Signal Processing, Sensing and Time Synchronisation techniques to process data
+
+### KPI 6
 6. Ensure hardware and software can be deployed in the field
-7. Display Heart Rate, Blood Oxygen and Respiratory Rate with respect to time on web dashboard
-8. Use ML/AI (KNN) to more accurately determine a Heart Rate, Respiratory rate, as well as other metrics such as predicted activity.
-9. Update/Refresh rate of minimum 4Hz
+
+### KPI 7
+
+Display Heart Rate, Blood Oxygen and Respiratory Rate with respect to time on web dashboard
+### KPI 8
+
+Use ML/AI (KNN) to more accurately determine a Heart Rate, Respiratory rate, as well as other metrics such as predicted activity.
+### KPI 9
+
+Update/Refresh rate of minimum 4Hz
 
 ## Kratos-Red-2.3 System Overview
 ![Block Diagram](https://github.com/rwardd/Kratos-Red/blob/main/photos/blockdiagram1.jpg)
