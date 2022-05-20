@@ -24,6 +24,7 @@ Tom will be first integrating the I2C interface between the Particle Argon and t
 
 ## Team Photo
 The team consists of Ryan Ward (Left) and Tom Salpietro (Right)
+
 ![Team Photo](https://github.com/rwardd/Kratos-Red/blob/main/Photo%20on%2018-5-2022%20at%201.36%20pm.jpg)
 
 
