@@ -25,7 +25,7 @@ Tom will be first integrating the I2C interface between the Particle Argon and t
 ## Team Photo
 The team consists of Ryan Ward (Left) and Tom Salpietro (Right)
 
-![Team Photo](https://github.com/rwardd/Kratos-Red/blob/main/Photo%20on%2018-5-2022%20at%201.36%20pm.jpg)
+![Team Photo](https://github.com/rwardd/Kratos-Red/blob/main/photos/teamphoto.jpg)
 
 
 # Kratos-Red-2 Project Overview
@@ -54,10 +54,10 @@ A list of KPIs are shown below:
 9. Update/Refresh rate of minimum 4Hz
 
 ## Kratos-Red-2.3 System Overview
-![Block Diagram](https://github.com/rwardd/Kratos-Red/blob/main/blockdiagram1.jpg)
+![Block Diagram](https://github.com/rwardd/Kratos-Red/blob/main/photos/blockdiagram1.jpg)
 
 The system consists of two sensors: AMG8833 (Top Left) & MAX30102 (Bottom Left). The sensors transfer data to the Particle Argon via I2C. The data is stored in GATT buffers, which the NRF52840 Dongle reads from. The neccesary data is sent via serial to the PC which processes the data and uploads it to a dashboard. The image below is the general software flow for the embedded devices:
-![Block Diagram](https://github.com/rwardd/Kratos-Red/blob/main/softwareflow.jpg)
+![Block Diagram](https://github.com/rwardd/Kratos-Red/blob/main/photos/softwareflow.jpg)
 
 ## Kratos-Red-2.4 Sensor Integration
 The system utilises two sensors: AMG8833 & MAX30102. 
@@ -70,7 +70,7 @@ To create a hand-held device, the Particle Argon will communicate with the NRF52
 The wireless message protocol diagram is shown below:
 
 
-![Block Diagram](https://github.com/rwardd/Kratos-Red/blob/main/wirelessprotocol.jpg)
+![Block Diagram](https://github.com/rwardd/Kratos-Red/blob/main/photos/wirelessprotocol.jpg)
 
 ## Kratos-Red-2.6 Algorithm Schemes Used
 There will be multiple algorithms to measure both the heart rate and blood oxygen of the user. These include signal filtering algorithms, as well as an SPO2 algorithm to measure blood oxygen level.
