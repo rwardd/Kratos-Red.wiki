@@ -1,2 +1,4 @@
 # Kratos-Red-4 Progress
-A separate page for keeping of project progress
+## Progress Update 1
+Communicating with both sensors using I2C, able to get a heat map of the GRID-EYE sensor.  Development of heart rate and SPO2 detection underway.
+
