@@ -67,7 +67,7 @@ Use Signal Processing, Sensing and Time Synchronisation techniques to process da
 Display Heart Rate, Blood Oxygen and Respiratory Rate with respect to time on web dashboard
 ### KPI 8
 
-Use ML/AI (KNN) to more accurately determine a Heart Rate, Respiratory rate, as well as other metrics such as predicted activity.
+Display Biometrics on an OLED screen
 ### KPI 9
 
 Update/Refresh rate of minimum 4Hz
