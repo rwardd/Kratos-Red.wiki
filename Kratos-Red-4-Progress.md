@@ -20,3 +20,4 @@ Integration with GRID-EYE sensor complete, sending all data to dashboard over bl
 
 ## Progress Update 6
 Implemented OLED functionality to display heart rate and spo2.
+![dash](https://github.com/rwardd/Kratos-Red/blob/main/photos/image.png)
