@@ -113,6 +113,20 @@ Equipment Used in Project:
 6. J-Link Edu Programmer 
 7. Zephyr RTOS
 
+# Kratos-Red-5 Configurability and Deployment
+The max30102 sensor is able to be configured to read temperature as well, by changing the source code to enable registers that measure temperature.  This was omitted in the project, as the GRID-EYE sensor automatically detects temperature. The GRID-EYE can also be configured to be used as a simple detection system at around 7m of range. 
+
+The physical and software setup is quite simple. The physical setup involves fixing the GRID-EYE sensor to an elevated position, aimed at the head of the subject. The max30102 needs to be applied at a constant pressure, so an apparatus is used to do so.  In order to build in the field, the following command can be run for the argon (when in the working directory):
+
+```west build -b particle_argon -- -DSHIELD=ssd1306_128x64```
+
+and for the dongle:
+
+```west build -p auto```
+
+
+
+
 
 
 
